@@ -210,12 +210,9 @@ def ios():
                 "\t\t\t<key>SKAdNetworkIdentifier</key>\n\t\t\t<string>cstr6suwn9.skadnetwork</string>\n"
                 "\t\t</dict>\n\t</array>\n"
             )
-        if "NSUserTrackingUsageDescription" not in s:
-            extra += (
-                "\t<key>NSUserTrackingUsageDescription</key>\n"
-                "\t<string>Reklamları ilgi alanlarınıza göre göstermek için kullanılır. / "
-                "Used to show more relevant ads.</string>\n"
-            )
+        # Çocuk uygulaması: App Tracking Transparency istenmez (IDFA yok);
+        # izleme açıklaması da eklenmez (Apple Kids / 5.1.4), varsa çıkarılır.
+        s = re.sub(r"\s*<key>NSUserTrackingUsageDescription</key>\s*<string>[^<]*</string>", "", s)
         # iPad: every orientation (required for Split View / Stage Manager);
         # iPhone orientation is chosen at runtime (portrait).
         if "UISupportedInterfaceOrientations~ipad" not in s:
