@@ -93,6 +93,15 @@ def android():
                 '    <meta-data android:name="firebase_analytics_collection_deactivated" android:value="true"/>\n    </application>',
                 1,
             )
+        # Google Mobile Ads SDK: açılışta otomatik ölçüm (app measurement)
+        # başlatması geciktirilir; SDK çocuk modunda yalnız ebeveyn kapısı
+        # geçilip ilk ödüllü reklam istendiğinde başlatılır (LazyAdsService).
+        if "com.google.android.gms.ads.DELAY_APP_MEASUREMENT_INIT" not in s:
+            s = s.replace(
+                "</application>",
+                '    <meta-data android:name="com.google.android.gms.ads.DELAY_APP_MEASUREMENT_INIT" android:value="true"/>\n    </application>',
+                1,
+            )
         # Play Aileler politikası: yalnız çocuklara yönelik uygulama Android
         # reklam kimliğini (AAID) iletmez. AdMob / play-services-ads-identifier
         # kitaplıklarının eklediği AD_ID izni birleşik manifest'ten çıkarılır.

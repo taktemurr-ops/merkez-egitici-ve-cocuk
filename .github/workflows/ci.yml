@@ -142,7 +142,7 @@ jobs:
               echo "::error::$apk reklam kimliği iznini (AD_ID / AdServices) içeriyor"; fail=1
             fi
             "$AAPT2" dump xmltree --file AndroidManifest.xml "$apk" > "$RUNNER_TEMP/man.txt"
-            for k in google_analytics_adid_collection_enabled firebase_analytics_collection_deactivated firebase_analytics_collection_enabled; do
+            for k in google_analytics_adid_collection_enabled firebase_analytics_collection_deactivated firebase_analytics_collection_enabled com.google.android.gms.ads.DELAY_APP_MEASUREMENT_INIT; do
               grep -q "\"$k\"" "$RUNNER_TEMP/man.txt" || { echo "::error::$apk: $k meta-data yok"; fail=1; }
             done
           done
