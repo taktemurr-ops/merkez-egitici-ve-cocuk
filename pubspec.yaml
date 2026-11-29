@@ -170,7 +170,7 @@ dependencies:
   oyun_masal_yapici:
     git:
       url: https://github.com/taktemurr-ops/oyun-masal-yapici
-      ref: 6c7319b4805f83b0eb20056f078d18ae7bef7f29
+      ref: ba6457cd71cc52c4e77e5d1c5dfcb2993e494284
   oyun_oyuncak_ev:
     git:
       url: https://github.com/taktemurr-ops/oyun-oyuncak-ev
@@ -200,7 +200,7 @@ dependency_overrides:
   egitici_motoru:
     git:
       url: https://github.com/taktemurr-ops/egitici-motoru
-      ref: a7bc7bd0c700f5f4307c5321a332fea3e06b3fea
+      ref: f50b371c1945f34edba290b9c09d5aa7e55839c5
 
 dev_dependencies:
   flutter_test:
