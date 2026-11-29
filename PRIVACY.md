@@ -1,6 +1,6 @@
 # Gizlilik Politikası · Privacy Policy — Eğitici Çocuk Oyunları / Kids Learning Games
 
-_Son güncelleme / Last updated: 2026-11-26_
+_Son güncelleme / Last updated: 2026-11-29_
 
 Bu uygulama çocuklar için tasarlanmıştır (Google Play "Aileler için tasarlandı" ve Apple "Çocuklar" kategorisi kuralları gözetilerek).
 This app is designed for children (following Google Play "Designed for Families" and Apple Kids category rules).
@@ -33,7 +33,25 @@ This app is designed for children (following Google Play "Designed for Families"
 ### English
 - **Backup:** If Android's own backup is on, app data (progress, settings, records) may be included in the encrypted device backup in your Google account; you can turn this off in the device settings.
 
-İletişim / Contact: (yayıncı e-posta adresi / publisher e-mail)
+İletişim / Contact: uygulama içi Geri bildirim formu (Ayarlar › Geri bildirim gönder; ebeveyn kapısının arkasında) / in-app Feedback form (Settings › Send feedback; behind the parental gate)
+
+## Geri bildirim formu / Feedback form
+
+### Türkçe
+- Geri bildirim yalnızca ebeveyn kapısından geçilerek gönderilebilir. Gönderilen: tür (hata / öneri / şikâyet), başlık, açıklama; isteğe bağlı olarak formun açıldığı ekranın görüntüsü ve (onay kutusu açıksa) uygulama sürümü, platform, mağaza, ekran boyutu ve dil ayarı. E-posta adresi istenmez, çocuktan kişisel veri alınmaz.
+- Mesaj rastgele bir anonim Firebase kimliğiyle Google Firebase'e (Cloud Firestore) yazılır ve geliştiriciye e-postayla iletilir. Ekran görüntüsü iletildikten sonra sunucudan silinir; kayıt en geç 90 gün sonra silinir. Çevrimdışıyken mesaj cihazda bekler, bağlantı gelince gönderilir.
+
+### English
+- Feedback can only be sent after passing the parental gate. Sent: type (bug / suggestion / complaint), title, description; optionally a screenshot of the screen the form was opened from and (if the checkbox is on) app version, platform, store, screen size and language setting. No e-mail address is asked for and no personal data is collected from the child.
+- The message is written to Google Firebase (Cloud Firestore) under a random anonymous Firebase ID and forwarded to the developer by e-mail. The screenshot is deleted from the server once forwarded; the record is deleted after at most 90 days. While offline the message waits on the device and is sent when a connection is available.
+
+## Yalnız bu cihazda modu / Device only mode
+
+### Türkçe
+- **Yalnız bu cihazda modu:** Ayarlar'daki bu anahtar açıkken çevrimiçi özellikler (çevrimiçi oyun, bulut kaydı, telefon değişimi, skor tabloları, aile paylaşımı), sunucu skor denetimi, kullanım ölçümü ve çökme raporları kapanır; bu özellikler için cihazdan veri gönderilmez. Bu sırada yazdığınız geri bildirim cihazda bekler ve ancak modu kapatınca gönderilir. Satın alma yaptığınızda makbuz doğrulaması yine yapılır. Reklamlar bu moddan etkilenmez; reklam tercihleriniz Ayarlar › Reklam ayarları'ndan yönetilir.
+
+### English
+- **Device only mode:** While this switch in Settings is on, online features (online play, cloud save, phone transfer, leaderboards, family sharing), server score checks, usage measurement and crash reports are turned off, and no data is sent from the device for them. Feedback you write meanwhile waits on the device and is sent only after you turn the mode off. If you make a purchase, the receipt is still verified. Ads are not affected by this mode; manage ad choices in Settings › Ad settings.
 
 ## Diğer Android mağazaları / Other Android stores
 
