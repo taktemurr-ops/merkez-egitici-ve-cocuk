@@ -48,11 +48,11 @@ This app is designed for children (following Google Play "Designed for Families"
 ## Yalnız bu cihazda modu / Device only mode
 
 ### Türkçe
-- **Yalnız bu cihazda modu:** Ayarlar'daki bu anahtar açıkken çevrimiçi özellikler (çevrimiçi oyun, bulut kaydı, telefon değişimi, skor tabloları, aile paylaşımı), sunucu skor denetimi, kullanım ölçümü ve çökme raporları kapanır; bu özellikler için cihazdan veri gönderilmez. Bu sırada yazdığınız geri bildirim cihazda bekler ve ancak modu kapatınca gönderilir. Satın alma yaptığınızda makbuz doğrulaması yine yapılır. Reklamlar bu moddan etkilenmez; reklam tercihleriniz Ayarlar › Reklam ayarları'ndan yönetilir.
+- **Yalnız bu cihazda modu:** Ayarlar'daki bu anahtar açıkken çevrimiçi özellikler (çevrimiçi oyun, bulut kaydı, telefon değişimi, skor tabloları, aile paylaşımı), sunucu skor denetimi, kullanım ölçümü ve çökme raporları kapanır; bu özellikler için cihazdan veri gönderilmez. Bu sırada yazdığınız geri bildirim cihazda bekler ve ancak modu kapatınca gönderilir. Satın alma yaptığınızda makbuz doğrulaması yine yapılır. Bu modda reklamlar kişiselleştirilmez; reklam gösterimi için reklam ağına yalnız temel teknik bilgiler (cihaz türü, IP adresi gibi) gider.
 - **Ebeveyn paneli** (ebeveyn kapısının arkasında): günlük oyun süresi sınırı ve son 7 günün oyun süreleri yalnızca bu cihazda tutulur, hiçbir yere gönderilmez; panelden silinebilir.
 
 ### English
-- **Device only mode:** While this switch in Settings is on, online features (online play, cloud save, phone transfer, leaderboards, family sharing), server score checks, usage measurement and crash reports are turned off, and no data is sent from the device for them. Feedback you write meanwhile waits on the device and is sent only after you turn the mode off. If you make a purchase, the receipt is still verified. Ads are not affected by this mode; manage ad choices in Settings › Ad settings.
+- **Device only mode:** While this switch in Settings is on, online features (online play, cloud save, phone transfer, leaderboards, family sharing), server score checks, usage measurement and crash reports are turned off, and no data is sent from the device for them. Feedback you write meanwhile waits on the device and is sent only after you turn the mode off. If you make a purchase, the receipt is still verified. In this mode ads are not personalized; only basic technical information (such as device type and IP address) goes to the ad network to show them.
 - **Parent dashboard** (behind the parental gate): the daily play-time limit and the last 7 days of play time are stored only on this device and never sent; they can be deleted from the dashboard.
 
 ## Diğer Android mağazaları / Other Android stores
