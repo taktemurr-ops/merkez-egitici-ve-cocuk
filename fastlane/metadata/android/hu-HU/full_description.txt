@@ -1,6 +1,6 @@
-Oktató Gyerekjátékok 41 oktató játékot gyűjt egybe: ábécé, betűrajzolás és szótagok; számok, óra, összeadás, szorzótábla, törtek és pénz; formák, színezés és zongora; állatok, évszakok, bolygók, zászlók, térképkirakó és közlekedés; figyelem, labirintusok és blokkprogramozás. Képes útmutatók – azoknak is, akik még nem olvasnak.
+Oktató Gyerekjátékok 42 oktató játékot gyűjt egybe: ábécé, betűrajzolás és szótagok; számok, óra, összeadás, szorzótábla, törtek és pénz; formák, színezés és zongora; állatok, évszakok, bolygók, zászlók, térképkirakó és közlekedés; figyelem, labirintusok és blokkprogramozás. Képes útmutatók – azoknak is, akik még nem olvasnak.
 
-• Betűk és olvasás: Ábécé Tanuló, Betűrajzoló, Szótagolvasó, Angol Szókártyák, A Világ Ábécéi, Mesekönyvtár
+• Betűk és olvasás: Ábécé Tanuló, Betűrajzoló, Szótagolvasó, Angol Szókártyák, A Világ Ábécéi, Mesekönyvtár, Mesekészítő
 • Számok és matek: Számtanuló, Összeadás és Kivonás, Szorzótábla, Számolóverseny, Törtek, Pénzszámolás, Óraleolvasó
 • Formák, művészet és zene: Formák és Színek, Geometriai Formák, Kifestőkönyv, Számozott Kifestő, Gyerekzongora, Kottatanuló
 • Fedezd fel a világot: Állatok és Hangok, Évszakok és Időjárás, Naprendszer, A Világ Zászlói, Fővárosok és Térképek, Törökország-térképkirakó, Közlekedj Biztonságosan, Dinoszauruszok, Gyümölcsök és Zöldségek

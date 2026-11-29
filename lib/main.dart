@@ -40,6 +40,7 @@ import 'package:oyun_trafik_kurallari/oyun_trafik_kurallari.dart';
 import 'package:oyun_turkiye_haritasi_yapbozu/oyun_turkiye_haritasi_yapbozu.dart';
 import 'package:oyun_vucudumuz/oyun_vucudumuz.dart';
 import 'package:oyun_zit_kavramlar/oyun_zit_kavramlar.dart';
+import 'package:oyun_masal_yapici/oyun_masal_yapici.dart';
 import 'package:studio_core/app/approved_hub.dart';
 import 'package:studio_core/app/hub.dart';
 
@@ -165,9 +166,11 @@ final hubConfig = HubConfig(
     oyuncakEvConfig,
     minikVeterinerConfig,
     arabaTamirCocukConfig,
+    masalYapiciConfig,
   ],
   starters: ['oyun-alfabe-ogrenme', 'oyun-boyama-kitabi', 'oyun-sayi-ogrenme'],
   covers: const {
+    'oyun-masal-yapici': GameCover('ek6talemaker'),
     'oyun-alfabe-ogrenme': GameCover('abcc'),
     'oyun-baskentler-ve-harita': GameCover('pinc'),
     'oyun-bayraklar-bilgi-oyunu': GameCover('flagkc'),
@@ -248,7 +251,7 @@ final hubConfig = HubConfig(
           'Chữ và đọc',
           'Titik at pagbasa',
         ],
-        ids: ['oyun-alfabe-ogrenme', 'oyun-harf-izleme', 'oyun-hece-okuma', 'oyun-ingilizce-kelime-kartlari', 'oyun-dunya-alfabeleri', 'oyun-masal-kitapligi']),
+        ids: ['oyun-alfabe-ogrenme', 'oyun-harf-izleme', 'oyun-hece-okuma', 'oyun-ingilizce-kelime-kartlari', 'oyun-dunya-alfabeleri', 'oyun-masal-kitapligi', 'oyun-masal-yapici']),
     HubSection(
         title: [
           'Sayılar ve matematik',

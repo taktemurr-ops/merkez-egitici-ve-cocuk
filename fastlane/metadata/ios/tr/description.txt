@@ -1,6 +1,6 @@
-Eğitici Çocuk Oyunları, 32 öğretici oyunu tek uygulamada toplar: alfabe, harf izleme ve hece okuma; sayılar, saat, toplama, çarpım, kesirler ve para; şekiller, boyama ve piyano; hayvanlar, mevsimler, gezegenler, bayraklar, Türkiye haritası ve trafik kuralları; dikkat, labirent ve blok kodlama. Talimatlar resimlerle verilir, okumayı bilmeyen küçükler de oynayabilir.
+Eğitici Çocuk Oyunları, 33 öğretici oyunu tek uygulamada toplar: alfabe, harf izleme ve hece okuma; sayılar, saat, toplama, çarpım, kesirler ve para; şekiller, boyama ve piyano; hayvanlar, mevsimler, gezegenler, bayraklar, Türkiye haritası ve trafik kuralları; dikkat, labirent ve blok kodlama. Talimatlar resimlerle verilir, okumayı bilmeyen küçükler de oynayabilir.
 
-• Harfler ve okuma: Alfabe Öğrenme, Harf İzleme, Hece Okuma, İngilizce Kelime Kartları, Dünya Alfabeleri, Masal Kitaplığı
+• Harfler ve okuma: Alfabe Öğrenme, Harf İzleme, Hece Okuma, İngilizce Kelime Kartları, Dünya Alfabeleri, Masal Kitaplığı, Masal Yapıcı
 • Sayılar ve matematik: Sayı Öğrenme, Toplama ve Çıkarma, Çarpım Tablosu, Matematik Yarışı, Kesirler, Para Sayma, Saat Öğrenme
 • Şekil, sanat ve müzik: Şekil ve Renk, Geometri Şekilleri, Boyama Kitabı, Sayıyla Boyama, Çocuk Piyanosu, Notalarla Tanışma
 • Dünyayı keşfet: Hayvanlar ve Sesleri, Mevsimler ve Hava, Güneş Sistemi, Bayraklar, Başkentler ve Harita, Türkiye Haritası Yapbozu, Trafik Kuralları

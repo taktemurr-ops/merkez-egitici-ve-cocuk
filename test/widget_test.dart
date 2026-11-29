@@ -43,6 +43,7 @@ void main() {
       'oyun-vucudumuz',
       'oyun-dunya-alfabeleri',
       'oyun-masal-kitapligi',
+      'oyun-masal-yapici',
       'oyun-oyuncak-ev',
       'oyun-minik-veteriner',
       'oyun-araba-tamir-cocuk',
