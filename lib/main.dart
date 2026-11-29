@@ -163,10 +163,10 @@ final hubConfig = HubConfig(
     vucudumuzConfig,
     dunyaAlfabeleriConfig,
     masalKitapligiConfig,
+    masalYapiciConfig,
     oyuncakEvConfig,
     minikVeterinerConfig,
     arabaTamirCocukConfig,
-    masalYapiciConfig,
   ],
   starters: ['oyun-alfabe-ogrenme', 'oyun-boyama-kitabi', 'oyun-sayi-ogrenme'],
   covers: const {
