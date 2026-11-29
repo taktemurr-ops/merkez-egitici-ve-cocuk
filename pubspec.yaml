@@ -196,7 +196,7 @@ dependency_overrides:
   egitici_motoru:
     git:
       url: https://github.com/taktemurr-ops/egitici-motoru
-      ref: 40f6bf51e8a8616e418a222a7904359caacd5870
+      ref: 05e577dc6485d0a99f3ce21dee35e6bc95da8b74
 
 dev_dependencies:
   flutter_test:
