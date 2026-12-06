@@ -13,7 +13,7 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: b814c53c3f04f05a48cfa0cddf334ea934e72717
+      ref: f4be027f0af688d4f9c21ee3f8b2ba80132ab991
   # Merkezdeki oyunlar (her biri kendi deposunda)
   oyun_alfabe_ogrenme:
     git:
@@ -196,7 +196,7 @@ dependency_overrides:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: b814c53c3f04f05a48cfa0cddf334ea934e72717
+      ref: f4be027f0af688d4f9c21ee3f8b2ba80132ab991
   egitici_motoru:
     git:
       url: https://github.com/taktemurr-ops/egitici-motoru
